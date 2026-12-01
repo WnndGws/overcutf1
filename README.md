@@ -1,5 +1,5 @@
 # OvercutF1
-![GitHub last commit](https://img.shields.io/github/last-commit/wnndgws/boilerplate-repo)&nbsp;![GitHub top language](https://img.shields.io/github/languages/top/wnndgws/boilerplate-repo)&nbsp;![GitHub License](https://img.shields.io/github/license/wnndgws/boilerplate-repo)&nbsp;[![Versioning](https://img.shields.io/badge/version_scheme-EffVer-0097a7)](https://jacobtomlinson.dev/effver)&nbsp;![GitHub release](https://img.shields.io/github/v/release/wnndgws/boilerplate-repo)
+![GitHub last commit](https://img.shields.io/github/last-commit/wnndgws/overcutf1)&nbsp;![GitHub top language](https://img.shields.io/github/languages/top/wnndgws/overcutf1)&nbsp;![GitHub License](https://img.shields.io/github/license/wnndgws/overcutf1)&nbsp;[![Versioning](https://img.shields.io/badge/version_scheme-EffVer-0097a7)](https://jacobtomlinson.dev/effver)&nbsp;![GitHub release](https://img.shields.io/github/v/release/wnndgws/overcutf1)
 
 
 ## Description
